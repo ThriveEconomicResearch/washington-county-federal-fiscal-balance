@@ -1,0 +1,12 @@
+﻿fiscal_year,load_batch_id,transactions,missing_observation,missing_observation_net_usd,missing_observation_abs_usd,multiple_observations,repeated_raw_links,missing_direct,missing_direct_net_usd,missing_direct_abs_usd,multiple_direct
+2018,2,19,0,0,0,19,0,0,0,0,0
+2018,4,29,0,0,0,29,0,0,0,0,0
+2018,22,74692,0,0,0,0,0,0,0,0,0
+2019,2,10,0,0,0,10,0,0,0,0,0
+2019,4,29,0,0,0,29,0,0,0,0,0
+2019,23,123173,0,0,0,0,0,0,0,0,0
+2020,14,110244,0,0,0,35,0,0,0,0,0
+2021,15,104818,0,0,0,33,0,0,0,0,0
+2022,16,107814,0,0,0,32,0,0,0,0,0
+2023,17,109731,0,0,0,23,0,0,0,0,0
+2024,5,120813,0,0,0,21,0,0,0,0,0

@@ -1,0 +1,92 @@
+2026-12-30 11:06:39,964 INFO Both committed chart versions reproduce all 14 annual controls exactly.
+2026-12-30 11:06:40,156 INFO Committed source-lineage search: 21 matching lines, 18 candidate paths.
+2026-12-30 11:06:40,196 INFO Committed 243e1 upstream controls: all 14 values exactly match both presentations.
+2026-12-30 11:06:40,571 INFO FY2018 canonical transactions: starting
+2026-12-30 11:06:40,901 INFO FY2018 canonical transactions: 74740 rows in 0.3s
+2026-12-30 11:06:40,947 INFO FY2018 observed county geography: starting
+2026-12-30 11:06:42,034 INFO FY2018 observed county geography: 74740 rows in 1.1s
+2026-12-30 11:06:42,080 INFO FY2018 raw_direct: starting
+2026-12-30 11:06:55,831 INFO FY2018 raw_direct: 74740 rows in 13.8s
+2026-12-30 11:06:56,003 INFO FY2018 raw_direct: 74740 distinct, 74740 source rows, 0 multi-observation, 59622 selected
+2026-12-30 11:06:56,003 INFO FY2018 raw_observation: starting
+2026-12-30 11:06:58,677 INFO FY2018 raw_observation: 74807 rows in 2.7s
+2026-12-30 11:06:58,873 INFO FY2018 raw_observation: 74740 distinct, 74807 source rows, 48 multi-observation, 59622 selected
+2026-12-30 11:06:58,930 INFO FY2018 DOE statewide $3346740935.87; Benton + Franklin $3333225129.96 (99.596150%), raw FIPS exact 885/885 direct, 885/885 observation
+2026-12-30 11:06:58,930 INFO FY2018 DOD statewide $9533815962.71; Benton + Franklin $31392922.47 (0.329280%), raw FIPS exact 58737/58737 direct, 58737/58737 observation
+2026-12-30 11:06:58,940 INFO FY2019 canonical transactions: starting
+2026-12-30 11:06:59,382 INFO FY2019 canonical transactions: 123212 rows in 0.4s
+2026-12-30 11:06:59,443 INFO FY2019 observed county geography: starting
+2026-12-30 11:06:59,711 INFO FY2019 observed county geography: 123212 rows in 0.3s
+2026-12-30 11:06:59,782 INFO FY2019 raw_direct: starting
+2026-12-30 11:07:13,248 INFO FY2019 raw_direct: 123212 rows in 13.5s
+2026-12-30 11:07:13,540 INFO FY2019 raw_direct: 123212 distinct, 123212 source rows, 0 multi-observation, 76466 selected
+2026-12-30 11:07:13,540 INFO FY2019 raw_observation: starting
+2026-12-30 11:07:17,118 INFO FY2019 raw_observation: 123261 rows in 3.6s
+2026-12-30 11:07:17,407 INFO FY2019 raw_observation: 123212 distinct, 123261 source rows, 39 multi-observation, 76466 selected
+2026-12-30 11:07:17,483 INFO FY2019 DOE statewide $3400360183.88; Benton + Franklin $3381649897.34 (99.449756%), raw FIPS exact 806/806 direct, 806/806 observation
+2026-12-30 11:07:17,484 INFO FY2019 DOD statewide $10911230325.08; Benton + Franklin $24951227.87 (0.228675%), raw FIPS exact 75660/75660 direct, 75660/75660 observation
+2026-12-30 11:07:17,494 INFO FY2020 canonical transactions: starting
+2026-12-30 11:07:17,781 INFO FY2020 canonical transactions: 110244 rows in 0.3s
+2026-12-30 11:07:17,845 INFO FY2020 observed county geography: starting
+2026-12-30 11:07:18,119 INFO FY2020 observed county geography: 110244 rows in 0.3s
+2026-12-30 11:07:18,171 INFO FY2020 raw_direct: starting
+2026-12-30 11:07:29,679 INFO FY2020 raw_direct: 110244 rows in 11.5s
+2026-12-30 11:07:29,935 INFO FY2020 raw_direct: 110244 distinct, 110244 source rows, 0 multi-observation, 69845 selected
+2026-12-30 11:07:29,936 INFO FY2020 raw_observation: starting
+2026-12-30 11:07:32,361 INFO FY2020 raw_observation: 110287 rows in 2.4s
+2026-12-30 11:07:32,617 INFO FY2020 raw_observation: 110244 distinct, 110287 source rows, 35 multi-observation, 69845 selected
+2026-12-30 11:07:32,686 INFO FY2020 DOE statewide $3645894732.75; Benton + Franklin $3630475202.65 (99.577071%), raw FIPS exact 765/765 direct, 765/765 observation
+2026-12-30 11:07:32,686 INFO FY2020 DOD statewide $7010260608.19; Benton + Franklin $9105716.50 (0.129891%), raw FIPS exact 69080/69080 direct, 69080/69080 observation
+2026-12-30 11:07:32,698 INFO FY2021 canonical transactions: starting
+2026-12-30 11:07:32,965 INFO FY2021 canonical transactions: 104818 rows in 0.3s
+2026-12-30 11:07:33,016 INFO FY2021 observed county geography: starting
+2026-12-30 11:07:33,272 INFO FY2021 observed county geography: 104818 rows in 0.3s
+2026-12-30 11:07:33,325 INFO FY2021 raw_direct: starting
+2026-12-30 11:07:41,410 INFO FY2021 raw_direct: 104818 rows in 8.1s
+2026-12-30 11:07:41,625 INFO FY2021 raw_direct: 104818 distinct, 104818 source rows, 0 multi-observation, 65604 selected
+2026-12-30 11:07:41,625 INFO FY2021 raw_observation: starting
+2026-12-30 11:07:43,951 INFO FY2021 raw_observation: 104855 rows in 2.3s
+2026-12-30 11:07:44,236 INFO FY2021 raw_observation: 104818 distinct, 104855 source rows, 33 multi-observation, 65604 selected
+2026-12-30 11:07:44,301 INFO FY2021 DOE statewide $3534150689.03; Benton + Franklin $3521780398.73 (99.649978%), raw FIPS exact 815/815 direct, 815/815 observation
+2026-12-30 11:07:44,302 INFO FY2021 DOD statewide $10050731735.41; Benton + Franklin $4407873.97 (0.043856%), raw FIPS exact 64789/64789 direct, 64789/64789 observation
+2026-12-30 11:07:44,315 INFO FY2022 canonical transactions: starting
+2026-12-30 11:07:44,587 INFO FY2022 canonical transactions: 107814 rows in 0.3s
+2026-12-30 11:07:44,676 INFO FY2022 observed county geography: starting
+2026-12-30 11:07:44,924 INFO FY2022 observed county geography: 107814 rows in 0.2s
+2026-12-30 11:07:44,974 INFO FY2022 raw_direct: starting
+2026-12-30 11:07:53,165 INFO FY2022 raw_direct: 107814 rows in 8.2s
+2026-12-30 11:07:53,387 INFO FY2022 raw_direct: 107814 distinct, 107814 source rows, 0 multi-observation, 66792 selected
+2026-12-30 11:07:53,387 INFO FY2022 raw_observation: starting
+2026-12-30 11:07:55,733 INFO FY2022 raw_observation: 107859 rows in 2.3s
+2026-12-30 11:07:55,953 INFO FY2022 raw_observation: 107814 distinct, 107859 source rows, 32 multi-observation, 66792 selected
+2026-12-30 11:07:56,013 INFO FY2022 DOE statewide $3377587236.03; Benton + Franklin $3340711636.14 (98.908227%), raw FIPS exact 764/764 direct, 764/764 observation
+2026-12-30 11:07:56,013 INFO FY2022 DOD statewide $6836566081.96; Benton + Franklin $4996145.97 (0.073080%), raw FIPS exact 66028/66028 direct, 66028/66028 observation
+2026-12-30 11:07:56,022 INFO FY2023 canonical transactions: starting
+2026-12-30 11:07:56,335 INFO FY2023 canonical transactions: 109731 rows in 0.3s
+2026-12-30 11:07:56,391 INFO FY2023 observed county geography: starting
+2026-12-30 11:07:56,650 INFO FY2023 observed county geography: 109731 rows in 0.3s
+2026-12-30 11:07:56,703 INFO FY2023 raw_direct: starting
+2026-12-30 11:08:05,587 INFO FY2023 raw_direct: 109731 rows in 8.9s
+2026-12-30 11:08:05,813 INFO FY2023 raw_direct: 109731 distinct, 109731 source rows, 0 multi-observation, 64752 selected
+2026-12-30 11:08:05,814 INFO FY2023 raw_observation: starting
+2026-12-30 11:08:08,257 INFO FY2023 raw_observation: 109759 rows in 2.4s
+2026-12-30 11:08:08,490 INFO FY2023 raw_observation: 109731 distinct, 109759 source rows, 23 multi-observation, 64752 selected
+2026-12-30 11:08:08,548 INFO FY2023 DOE statewide $3658192779.48; Benton + Franklin $3632088929.44 (99.286428%), raw FIPS exact 720/720 direct, 720/720 observation
+2026-12-30 11:08:08,548 INFO FY2023 DOD statewide $7056659081.41; Benton + Franklin $3736522.15 (0.052950%), raw FIPS exact 64032/64032 direct, 64032/64032 observation
+2026-12-30 11:08:08,560 INFO FY2024 canonical transactions: starting
+2026-12-30 11:08:08,828 INFO FY2024 canonical transactions: 120813 rows in 0.3s
+2026-12-30 11:08:08,893 INFO FY2024 observed county geography: starting
+2026-12-30 11:08:09,180 INFO FY2024 observed county geography: 120813 rows in 0.3s
+2026-12-30 11:08:09,262 INFO FY2024 raw_direct: starting
+2026-12-30 11:08:19,577 INFO FY2024 raw_direct: 120813 rows in 10.3s
+2026-12-30 11:08:19,842 INFO FY2024 raw_direct: 120813 distinct, 120813 source rows, 0 multi-observation, 74116 selected
+2026-12-30 11:08:19,842 INFO FY2024 raw_observation: starting
+2026-12-30 11:08:22,424 INFO FY2024 raw_observation: 120839 rows in 2.6s
+2026-12-30 11:08:22,685 INFO FY2024 raw_observation: 120813 distinct, 120839 source rows, 21 multi-observation, 74116 selected
+2026-12-30 11:08:22,791 INFO FY2024 DOE statewide $4015469767.79; Benton + Franklin $3985074258.51 (99.243040%), raw FIPS exact 707/707 direct, 707/707 observation
+2026-12-30 11:08:22,792 INFO FY2024 DOD statewide $8731715325.97; Benton + Franklin $6239846.74 (0.071462%), raw FIPS exact 73409/73409 direct, 73409/73409 observation
+2026-12-30 11:08:22,808 INFO DOE-GEO-001B status: PASS_EXACT_COUNTY_RECONCILIATION
+2026-12-30 11:08:22,809 INFO DOE seven-year WA $24978396324.83 | Benton $24826384292.63 | Franklin $-1378839.86 | combined $24825005452.77 (99.385906%) | annual average $3546429350.40
+2026-12-30 11:08:22,809 INFO DOD seven-year WA $60130979120.73 | Benton $52625854.92 | Franklin $32204400.75 | combined $84830255.67 (0.141076%) | annual average $12118607.95
+2026-12-30 11:08:22,812 INFO Database transaction rolled back.
+2026-12-30 11:08:22,813 INFO Diagnostic exit code: 0. No database or repository writes authorized/performed.

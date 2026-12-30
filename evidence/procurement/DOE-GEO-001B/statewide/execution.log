@@ -1,0 +1,92 @@
+2026-12-29 22:55:04,043 INFO Both committed chart versions reproduce all 14 annual controls exactly.
+2026-12-29 22:55:04,155 INFO Committed source-lineage search: 21 matching lines, 18 candidate paths.
+2026-12-29 22:55:04,194 INFO Committed 243e1 upstream controls: all 14 values exactly match both presentations.
+2026-12-29 22:55:04,223 INFO Opening local wcffbp connection with default_transaction_read_only=on
+2026-12-29 22:55:04,378 INFO Confirmed read-only repeatable-read transaction.
+2026-12-29 22:55:04,379 INFO Running schema_inventory
+2026-12-29 22:55:04,391 INFO schema_inventory: 110 result rows
+2026-12-29 22:55:04,391 INFO Running annual_batch_controls
+2026-12-29 22:55:04,967 INFO annual_batch_controls: 11 result rows
+2026-12-29 22:55:04,967 INFO Running batch_sources
+2026-12-29 22:55:05,038 INFO batch_sources: 9 result rows
+2026-12-29 22:55:05,040 INFO Registry table absent as observed in 001A; not required. Continuing without it.
+2026-12-29 22:55:05,040 INFO Running raw_observation_coverage
+2026-12-29 22:55:09,724 INFO raw_observation_coverage: 11 result rows
+2026-12-29 22:55:09,726 INFO FY2018 canonical_transactions: query starting
+2026-12-29 22:55:11,071 INFO FY2018 canonical_transactions: 74740 result rows (1.3s)
+2026-12-29 22:55:11,162 INFO FY2018 geography: query starting
+2026-12-29 22:55:11,908 INFO FY2018 geography: 74740 result rows (0.7s)
+2026-12-29 22:55:12,050 INFO FY2018 raw_direct: query starting
+2026-12-29 22:55:21,586 INFO FY2018 raw_direct: 74740 result rows (9.5s)
+2026-12-29 22:55:21,889 INFO FY2018 raw_observation: query starting
+2026-12-29 22:55:23,524 INFO FY2018 raw_observation: 74807 result rows (1.6s)
+2026-12-29 22:55:23,807 INFO FY2018 split diagnostics complete; 74740 transactions and 18 result strata
+2026-12-29 22:55:23,819 INFO FY2019 canonical_transactions: query starting
+2026-12-29 22:55:24,042 INFO FY2019 canonical_transactions: 123212 result rows (0.2s)
+2026-12-29 22:55:24,160 INFO FY2019 geography: query starting
+2026-12-29 22:55:24,527 INFO FY2019 geography: 123212 result rows (0.4s)
+2026-12-29 22:55:24,800 INFO FY2019 raw_direct: query starting
+2026-12-29 22:55:37,277 INFO FY2019 raw_direct: 123212 result rows (12.5s)
+2026-12-29 22:55:37,733 INFO FY2019 raw_observation: query starting
+2026-12-29 22:55:39,686 INFO FY2019 raw_observation: 123261 result rows (2.0s)
+2026-12-29 22:55:40,111 INFO FY2019 split diagnostics complete; 123212 transactions and 18 result strata
+2026-12-29 22:55:40,130 INFO FY2020 canonical_transactions: query starting
+2026-12-29 22:55:40,315 INFO FY2020 canonical_transactions: 110244 result rows (0.2s)
+2026-12-29 22:55:40,434 INFO FY2020 geography: query starting
+2026-12-29 22:55:40,705 INFO FY2020 geography: 110244 result rows (0.3s)
+2026-12-29 22:55:41,013 INFO FY2020 raw_direct: query starting
+2026-12-29 22:55:51,763 INFO FY2020 raw_direct: 110244 result rows (10.7s)
+2026-12-29 22:55:52,148 INFO FY2020 raw_observation: query starting
+2026-12-29 22:55:53,669 INFO FY2020 raw_observation: 110287 result rows (1.5s)
+2026-12-29 22:55:54,028 INFO FY2020 split diagnostics complete; 110244 transactions and 18 result strata
+2026-12-29 22:55:54,042 INFO FY2021 canonical_transactions: query starting
+2026-12-29 22:55:54,282 INFO FY2021 canonical_transactions: 104818 result rows (0.2s)
+2026-12-29 22:55:54,381 INFO FY2021 geography: query starting
+2026-12-29 22:55:54,696 INFO FY2021 geography: 104818 result rows (0.3s)
+2026-12-29 22:55:55,031 INFO FY2021 raw_direct: query starting
+2026-12-29 22:56:02,312 INFO FY2021 raw_direct: 104818 result rows (7.3s)
+2026-12-29 22:56:02,675 INFO FY2021 raw_observation: query starting
+2026-12-29 22:56:04,258 INFO FY2021 raw_observation: 104855 result rows (1.6s)
+2026-12-29 22:56:04,597 INFO FY2021 split diagnostics complete; 104818 transactions and 18 result strata
+2026-12-29 22:56:04,608 INFO FY2022 canonical_transactions: query starting
+2026-12-29 22:56:04,789 INFO FY2022 canonical_transactions: 107814 result rows (0.2s)
+2026-12-29 22:56:04,894 INFO FY2022 geography: query starting
+2026-12-29 22:56:05,207 INFO FY2022 geography: 107814 result rows (0.3s)
+2026-12-29 22:56:05,493 INFO FY2022 raw_direct: query starting
+2026-12-29 22:56:13,960 INFO FY2022 raw_direct: 107814 result rows (8.5s)
+2026-12-29 22:56:14,357 INFO FY2022 raw_observation: query starting
+2026-12-29 22:56:15,948 INFO FY2022 raw_observation: 107859 result rows (1.6s)
+2026-12-29 22:56:16,310 INFO FY2022 split diagnostics complete; 107814 transactions and 18 result strata
+2026-12-29 22:56:16,325 INFO FY2023 canonical_transactions: query starting
+2026-12-29 22:56:16,522 INFO FY2023 canonical_transactions: 109731 result rows (0.2s)
+2026-12-29 22:56:16,629 INFO FY2023 geography: query starting
+2026-12-29 22:56:16,913 INFO FY2023 geography: 109731 result rows (0.3s)
+2026-12-29 22:56:17,240 INFO FY2023 raw_direct: query starting
+2026-12-29 22:56:24,889 INFO FY2023 raw_direct: 109731 result rows (7.6s)
+2026-12-29 22:56:25,242 INFO FY2023 raw_observation: query starting
+2026-12-29 22:56:26,764 INFO FY2023 raw_observation: 109759 result rows (1.5s)
+2026-12-29 22:56:27,135 INFO FY2023 split diagnostics complete; 109731 transactions and 18 result strata
+2026-12-29 22:56:27,146 INFO FY2024 canonical_transactions: query starting
+2026-12-29 22:56:27,341 INFO FY2024 canonical_transactions: 120813 result rows (0.2s)
+2026-12-29 22:56:27,462 INFO FY2024 geography: query starting
+2026-12-29 22:56:27,749 INFO FY2024 geography: 120813 result rows (0.3s)
+2026-12-29 22:56:28,085 INFO FY2024 raw_direct: query starting
+2026-12-29 22:56:37,227 INFO FY2024 raw_direct: 120813 result rows (9.1s)
+2026-12-29 22:56:37,629 INFO FY2024 raw_observation: query starting
+2026-12-29 22:56:39,347 INFO FY2024 raw_observation: 120839 result rows (1.7s)
+2026-12-29 22:56:39,750 INFO FY2024 split diagnostics complete; 120813 transactions and 18 result strata
+2026-12-29 22:56:39,765 INFO ALL 7 EXACT: raw_observation DOE funding all_loaded
+2026-12-29 22:56:39,766 INFO ALL 7 EXACT: raw_observation DOE funding canonical_wa_state
+2026-12-29 22:56:39,766 INFO ALL 7 EXACT: raw_observation DOE funding verified_wa_county
+2026-12-29 22:56:39,766 INFO ALL 7 EXACT: raw_observation DOD funding all_loaded
+2026-12-29 22:56:39,766 INFO ALL 7 EXACT: raw_observation DOD funding canonical_wa_state
+2026-12-29 22:56:39,766 INFO ALL 7 EXACT: raw_observation DOD funding verified_wa_county
+2026-12-29 22:56:39,766 INFO ALL 7 EXACT: raw_direct DOE funding all_loaded
+2026-12-29 22:56:39,766 INFO ALL 7 EXACT: raw_direct DOE funding canonical_wa_state
+2026-12-29 22:56:39,766 INFO ALL 7 EXACT: raw_direct DOE funding verified_wa_county
+2026-12-29 22:56:39,766 INFO ALL 7 EXACT: raw_direct DOD funding all_loaded
+2026-12-29 22:56:39,767 INFO ALL 7 EXACT: raw_direct DOD funding canonical_wa_state
+2026-12-29 22:56:39,767 INFO ALL 7 EXACT: raw_direct DOD funding verified_wa_county
+2026-12-29 22:56:39,767 INFO DOE all-seven-year exact candidate found: True
+2026-12-29 22:56:39,769 INFO Database transaction rolled back.
+2026-12-29 22:56:39,772 INFO Diagnostic exit code: 0. No database or repository writes authorized/performed.

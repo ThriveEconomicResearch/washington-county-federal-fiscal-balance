@@ -1,0 +1,7 @@
+{
+  "status": "PASS_EXACT_COUNTY_RECONCILIATION",
+  "annual_reconciliations": 14,
+  "county_year_agency_records": 546,
+  "raw_geography_nonexact_method_transaction_pairs": 0,
+  "qualification": "Reported net obligation attribution by OBSERVED primary place of performance; not cash outlays or locally retained income. Population denominators are a separate task."
+}

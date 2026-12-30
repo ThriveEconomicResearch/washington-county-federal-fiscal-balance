@@ -1,0 +1,6 @@
+{
+  "database": "wcffbp",
+  "read_only": "on",
+  "isolation": "repeatable read",
+  "server_version": "18.4"
+}
